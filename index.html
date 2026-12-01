@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutriMind</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER START -->
+    <header class="nm-header py-4">
+        <div class="container d-flex align-items-center justify-content-between">
+
+            <!-- Logo -->
+            <a href="#" class="d-flex align-items-center nm-logo">
+                <img src="./inages/Group 3.png" alt="NutriMind Logo" class="nm-logo-img">
+            </a>
+
+            <!-- Desktop Menu -->
+            <nav class="nm-menu d-none d-lg-flex align-items-center">
+                <ul class="nm-menu-list d-flex align-items-center">
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Meal Plans</a></li>
+                    <li><a href="#">Coaching</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Testimonial</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+
+                <a href="#" class="nm-main-btn ms-4">Get Your Meal Plan</a>
+            </nav>
+
+            <!-- Mobile Toggle Button -->
+            <button class="navbar-toggler d-lg-none border-0 shadow-none" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#mobileMenu">
+                <i class="bi bi-list" style="font-size: 32px;"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Offcanvas -->
+        <div class="offcanvas offcanvas-start nm-offcanvas" tabindex="-1" id="mobileMenu">
+            <div class="offcanvas-header">
+                <h5 class="text-white fw-bold">NutriMind</h5>
+                <button class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+            </div>
+
+            <div class="offcanvas-body">
+                <ul class="nm-offcanvas-menu">
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Meal Plans</a></li>
+                    <li><a href="#">Coaching</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Testimonial</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+
+                <a href="#" class="nm-main-btn w-100 mt-4 text-center">Get Your Meal Plan</a>
+            </div>
+        </div>
+    </header>
+    <!-- HEADER END -->
+
+    <!-- Banner Section -->
+    <section class="nm-banner" style="background-image: url('./inages/Rectangle\ 11.png');">
+        <div class="nm-banner-overlay"></div>
+
+        <div class="nm-banner-content">
+            <h1 class="nm-banner-title">
+                <span class="line1">Fuel Your Body.</span>
+                <span class="line2">Change Your Life.</span>
+            </h1>
+
+            <p class="nm-banner-subtitle">
+                Custom meal plans and 1-on-1 coaching designed for your lifestyle, goals, and dietary needs.
+            </p>
+
+            <div class="nm-banner-buttons">
+                <a href="#" class="nm-btn-primary">Get Your Meal Plan</a>
+                <a href="#" class="nm-btn-outline">Book a Coaching Session</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="nutrition-wrapper-bg">
+
+        <!-- Meet Your Nutrition Coach Section -->
+        <section class="coach-section position-relative py-5">
+            <div class="container d-flex flex-wrap align-items-center justify-content-between">
+
+                <!-- Left Image -->
+                <div class="coach-image col-lg-5 col-md-12 mb-4 mb-lg-0">
+                    <img src="./inages/Rectangle 12.png" alt="Nutrition Coach" class="img-fluid rounded">
+                </div>
+
+                <!-- Right Content -->
+                <div class="coach-content col-lg-6 col-md-12">
+                    <h2 class="coach-heading">
+                        Meet Your <span class="highlight">Nutrition Coach</span>
+                    </h2>
+                    <p class="coach-text">
+                        With a background in nutrition science and years of practical experience, I specialize in
+                        creating
+                        personalized meal plans that align with your body’s needs and daily lifestyle. My mission is to
+                        make
+                        healthy eating simple, enjoyable, and sustainable for people from all walks of life.
+                        <br><br>
+                        I’ve guided hundreds of clients toward healthier habits, improved energy levels, and long-term
+                        transformations—not with strict diets, but with realistic adjustments that fit into your life
+                        effortlessly.
+                    </p>
+                    <a href="#" class="nm-main-btn mt-3">About the Coach</a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- FEATURES SECTION -->
+        <section class="nm-features-section py-5">
+            <div class="container">
+
+                <div class="row justify-content-center g-4">
+
+                    <!-- Feature Box 1 -->
+                    <div class="col-xl-3 col-md-6">
+                        <div class="nm-feature-box">
+                            <img src="./inages/Frame 26.png" alt="Meal Plans" class="nm-feature-icon">
+                            <h3 class="nm-feature-title">Personalized Meal Plans</h3>
+                            <p class="nm-feature-text">
+                                Tailored to your goals, preferences, and health conditions.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Feature Box 2 -->
+                    <div class="col-xl-3 col-md-6">
+                        <div class="nm-feature-box">
+                            <img src="./inages/Frame 22.png" alt="Certified Coaches" class="nm-feature-icon">
+                            <h3 class="nm-feature-title">Certified Nutrition Coaches</h3>
+                            <p class="nm-feature-text">
+                                Work with professionals who understand your body’s needs.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Feature Box 3 -->
+                    <div class="col-xl-3 col-md-6">
+                        <div class="nm-feature-box">
+                            <img src="./inages/Frame 24.png" alt="Progress Tracking" class="nm-feature-icon">
+                            <h3 class="nm-feature-title">Easy Progress Tracking</h3>
+                            <p class="nm-feature-text">
+                                Monitor your improvements with simple progress tools.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Feature Box 4 -->
+                    <div class="col-xl-3 col-md-6">
+                        <div class="nm-feature-box">
+                            <img src="./inages/Frame 20 (2).png" alt="Consultations" class="nm-feature-icon">
+                            <h3 class="nm-feature-title">Flexible Online Consultations</h3>
+                            <p class="nm-feature-text">
+                                Book sessions anytime that fit your schedule.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <!-- MEAL PLAN SECTION -->
+    <section class="mealplan-section">
+        <div class="container">
+
+            <!-- Heading -->
+            <div class="mealplan-heading text-center">
+                <h2 class="mp-main-title">
+                    Choose Your <br><span>Perfect Meal Plan</span>
+                </h2>
+                <p class="mp-subtitle">
+                    Designed for your goals, preferences, and dietary needs.
+                </p>
+            </div>
+
+            <!-- Cards Row -->
+            <div class="row justify-content-center g-4">
+
+                <!-- Card 1 -->
+                <div class="col-xl-4 col-md-6">
+                    <div class="meal-card">
+                        <div class="meal-img-wrapper">
+                            <img src="./inages/Rectangle 19 (2).png" class="meal-img" alt="">
+                            <img src="./inages/Frame 34.png" class="meal-icon" alt="">
+                        </div>
+
+                        <div class="meal-info">
+                            <h3 class="meal-title">Weight Loss Meal Plan</h3>
+                            <p class="meal-text">
+                                Balanced, calorie-controlled meals to support healthy fat loss.
+                            </p>
+                            <a href="#" class="meal-btn">View Plan</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-xl-4 col-md-6">
+                    <div class="meal-card">
+                        <div class="meal-img-wrapper">
+                            <img src="./inages/Rectangle 20.png" class="meal-img" alt="">
+                            <img src="./inages/Frame 33.png" class="meal-icon" alt="">
+                        </div>
+
+                        <div class="meal-info">
+                            <h3 class="meal-title">Muscle Gain Meal Plan</h3>
+                            <p class="meal-text">
+                                High-protein meals curated for strength and muscle-building.
+                            </p>
+                            <a href="#" class="meal-btn">View Plan</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-xl-4 col-md-6">
+                    <div class="meal-card">
+                        <div class="meal-img-wrapper">
+                            <img src="./inages/Rectangle 21.png" class="meal-img" alt="">
+                            <img src="./inages/Frame 17.png" class="meal-icon" alt="">
+                        </div>
+
+                        <div class="meal-info">
+                            <h3 class="meal-title">Healthy Lifestyle Meal Plan</h3>
+                            <p class="meal-text">
+                                Clean eating, everyday nutrition, and long-term wellness support.
+                            </p>
+                            <a href="#" class="meal-btn">View Plan</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Bottom Button -->
+            <div class="text-center mt-5">
+                <a href="#" class="explore-btn">Explore All Meal Plans</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="guidance-section">
+        <div class="guidance-box">
+
+            <div class="guidance-content">
+                <h2 class="guidance-title">
+                    Guidance That
+                    <span>Keeps You on Track</span>
+                </h2>
+
+                <p class="guidance-subtext">
+                    Schedule a one-on-one session with a certified nutrition coach to discuss your goals,
+                    challenges, and lifestyle needs. Build a plan that works specifically for you.
+                </p>
+
+                <a href="#" class="guidance-btn">Book a Session for You</a>
+            </div>
+
+            <div class="guidance-image">
+                <img src="./inages/Rectangle 23.png" alt="Coaching Session">
+            </div>
+
+        </div>
+    </section>
+
+    <section class="nm-blog-section">
+        <div class="container">
+
+            <!-- Heading -->
+            <h2 class="nm-blog-heading">
+                Nutrition Tips,<br>
+                <span>Recipes & Expert Articles</span>
+            </h2>
+
+            <!-- Subheading -->
+            <p class="nm-blog-sub">
+                Stay informed with science-based nutrition guides and healthy recipes.
+            </p>
+
+            <!-- Button -->
+            <div class="nm-blog-btn-wrap">
+                <a href="#" class="nm-blog-btn">See All Blog Posts</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="testimonials-section">
+        <div class="wrapper">
+            <!-- Heading -->
+            <div class="ts-heading">
+                <h2><span class="ts-line1">What Our</span><span class="ts-line2">Clients Are Saying</span></h2>
+                <p class="ts-sub">Trusted by individuals who want real, sustainable nutrition change.</p>
+            </div>
+
+            <!-- Swiper -->
+            <div class="ts-swiper-wrap">
+                <div class="swiper ts-swiper">
+                    <div class="swiper-wrapper">
+
+                        <!-- Slide 1 -->
+                        <div class="swiper-slide">
+                            <div class="ts-slide-grid">
+                                <div class="ts-left">
+                                    <img src="./inages/Rectangle 27 (1).png" alt="client 1" class="ts-client-image">
+                                </div>
+
+                                <div class="ts-right">
+                                    <div class="ts-right-inner">
+                                        <img src="./inages/quotation (1) 1.png" alt="quote" class="ts-quote">
+                                        <div class="ts-stars">
+                                            <!-- five stars; you can replace with an svg sprite if preferred -->
+                                            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                                        </div>
+
+                                        <p class="ts-review">
+                                            Before this program, I always struggled with consistency. The personalized
+                                            meal plan and weekly coaching completely changed my approach to food. I feel
+                                            healthier and more confident every day.
+                                        </p>
+
+                                        <div class="ts-client-meta">
+                                            <img src="./inages/Ellipse 1.png" alt="robert" class="ts-client-thumb">
+                                            <div class="ts-client-namewrap">
+                                                <div class="ts-client-name">Robert James</div>
+                                                <div class="ts-client-role">Business Person</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2 -->
+                        <div class="swiper-slide">
+                            <div class="ts-slide-grid">
+                                <div class="ts-left">
+                                    <img src="./inages/Rectangle 27 (1).png" alt="client 2" class="ts-client-image">
+                                </div>
+
+                                <div class="ts-right">
+                                    <div class="ts-right-inner">
+                                        <img src="./inages/quotation (1) 1.png" alt="quote" class="ts-quote">
+                                        <div class="ts-stars">
+                                            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                                        </div>
+
+                                        <p class="ts-review">
+                                            The meal plans are realistic and delicious. I lost weight while keeping
+                                            energy up for work and family time. The coaching kept me accountable and
+                                            motivated.
+                                        </p>
+
+                                        <div class="ts-client-meta">
+                                            <img src="./inages/Ellipse 1.png" alt="emma" class="ts-client-thumb">
+                                            <div class="ts-client-namewrap">
+                                                <div class="ts-client-name">Emma Lee</div>
+                                                <div class="ts-client-role">Marketing Manager</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 3 (duplicate structure — add as many as you like) -->
+                        <div class="swiper-slide">
+                            <div class="ts-slide-grid">
+                                <div class="ts-left">
+                                    <img src="./inages/Rectangle 27 (1).png" alt="client 3" class="ts-client-image">
+                                </div>
+
+                                <div class="ts-right">
+                                    <div class="ts-right-inner">
+                                        <img src="./inages/quotation (1) 1.png" alt="quote" class="ts-quote">
+                                        <div class="ts-stars">
+                                            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                                        </div>
+
+                                        <p class="ts-review">
+                                            I finally stopped bingeing and started enjoying meals that actually support
+                                            my goals. The coach was compassionate and practical.
+                                        </p>
+
+                                        <div class="ts-client-meta">
+                                            <img src="./inages/Ellipse 1.png" alt="alex" class="ts-client-thumb">
+                                            <div class="ts-client-namewrap">
+                                                <div class="ts-client-name">Alex Morgan</div>
+                                                <div class="ts-client-role">Software Engineer</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Custom pagination (progress-style bullets) -->
+                <div class="ts-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="nm-footer">
+
+        <!-- TOP LOGO + VECTOR -->
+        <div class="nm-footer-top">
+            <img src="./inages/Group 3.1.png" alt="NutriMind Logo" class="nm-footer-logo">
+
+            <div class="nm-footer-top-vector" style="background-image: url('./inages/Vector\ 6.png');">
+            </div>
+        </div>
+
+        <!-- FOOTER CONTENT -->
+        <div class="nm-footer-box">
+            <div class="nm-footer-container">
+
+                <!-- COLUMN 1 -->
+                <div class="nm-col nm-col-links left-col">
+                    <h3 class="nm-col-title">Quick Links</h3>
+                    <ul class="nm-col-list">
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Meal Plans</a></li>
+                        <li><a href="#">Coaching</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Testimonial</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- COLUMN 2 - CTA -->
+                <div class="nm-col nm-col-cta">
+                    <h2 class="nm-cta-title">
+                        Start Your Personalized
+                        <span>Meal Plan Today.</span>
+                    </h2>
+
+                    <div class="nm-cta-buttons">
+                        <a class="btn btn1" href="#">Get Started</a>
+                        <a class="btn btn2" href="#">Book a Coaching Session</a>
+                    </div>
+
+                    <div class="nm-socials">
+                        <a class="social-item" href="#"><img src="./inages/facebook.png" alt=""></a>
+                        <a class="social-item" href="#"><img src="./inages/x.png" alt=""></a>
+                        <a class="social-item" href="#"><img src="./inages/insta.png" alt=""></a>
+                        <a class="social-item" href="#"><img src="./inages/linked.png" alt=""></a>
+                    </div>
+                </div>
+
+                <!-- COLUMN 3 -->
+                <div class="nm-col nm-col-links right-col">
+                    <h3 class="nm-col-title">Support</h3>
+                    <ul class="nm-col-list support-pad">
+                        <li><a href="#">Help Centre</a></li>
+                        <li><a href="#">Warranty</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Legal Notices</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- BOTTOM VECTOR -->
+        <div class="nm-footer-bottom-vector" style="background-image: url('./inages/Vector\ 7.png');">
+        </div>
+
+        <!-- COPYRIGHT -->
+        <div class="nm-footer-copyright">
+            <p>Copyright © 2025 NutriMinds. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!--js file-->
+    <script src="style.js"></script>
+
+
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
